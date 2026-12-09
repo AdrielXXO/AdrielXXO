@@ -68,22 +68,22 @@
 
   <p align="center">
     <a href="https://github.com/Adrielxxo/SAPSE-Astra">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-Astra&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-Astra">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-Astra&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-Astra">
     </a>
     <a href="https://github.com/Adrielxxo/SAPSE-SAPControl">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-SAPControl&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-SAPControl">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-SAPControl&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-SAPControl">
     </a>
     <a href="https://github.com/Adrielxxo/SAPSE-ReportGenerator">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-ReportGenerator&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-ReportGenerator">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-ReportGenerator&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-ReportGenerator">
     </a>
     <a href="https://github.com/Adrielxxo/SAPSE-SAPTrack">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-SAPTrack&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-SAPTrack">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-SAPTrack&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-SAPTrack">
     </a>
     <a href="https://github.com/Adrielxxo/SAPSE-BioSearch">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-BioSearch&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-BioSearch">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-BioSearch&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-BioSearch">
     </a>
     <a href="https://github.com/Adrielxxo/SAPSE-Optmizer">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-Optmizer&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-Optmizer">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=Adrielxxo&repo=SAPSE-Optmizer&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="SAPSE-Optmizer">
     </a>
   </p>
 
@@ -102,16 +102,16 @@
 
   <p align="center">
     <a href="https://github.com/wwebjs/whatsapp-web.js">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=wwebjs&repo=whatsapp-web.js&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="whatsapp-web.js">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=wwebjs&repo=whatsapp-web.js&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="whatsapp-web.js">
     </a>
     <a href="https://github.com/nathaneltitane/dextop">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=nathaneltitane&repo=dextop&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="dextop">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=nathaneltitane&repo=dextop&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="dextop">
     </a>
     <a href="https://github.com/alsa-project/snd-firewire-ctl-services">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=alsa-project&repo=snd-firewire-ctl-services&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="snd-firewire-ctl-services">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=alsa-project&repo=snd-firewire-ctl-services&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="snd-firewire-ctl-services">
     </a>
      <a href="https://github.com/dkrivoruchko/ScreenStream">
-      <img width="278" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=dkrivoruchko&repo=ScreenStream&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="ScreenStream">
+      <img width="278" src="https://readme-stats-adrielxxo.vercel.app/api/pin/?username=dkrivoruchko&repo=ScreenStream&theme=react&bg_color=121212&title_color=eaeaea&hide_border=true&icon_color=66adf8&show_icons=false" alt="ScreenStream">
     </a>
   </p>
   
